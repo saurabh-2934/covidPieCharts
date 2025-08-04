@@ -1,0 +1,22 @@
+/* Write your CSS here */
+.vaccinationByGender-container {
+  background-color: #1c1c2b;
+  padding: 5px 20px 5px 20px;
+  margin-bottom: 30px;
+}
+.vaccinationByGender-heading {
+  font-family: 'Roboto';
+  color: #cbd5e1;
+  font-size: 13px;
+  font-weight: 400;
+}
+.vaccinationByGender-cc {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@media screen and (min-width: 576px) {
+  .vaccinationByGender-heading {
+    font-size: 23px;
+  }
+}

@@ -1,0 +1,17 @@
+/* Write your CSS here */
+.vaccinationByAge-container {
+  background-color: #1c1c2b;
+  padding: 5px 20px 5px 20px;
+  margin-bottom: 30px;
+}
+.vaccinationByAge-heading {
+  font-family: 'Roboto';
+  color: #cbd5e1;
+  font-size: 13px;
+  font-weight: 400;
+}
+@media screen and (min-width: 576px) {
+  .vaccinationByAge-heading {
+    font-size: 23px;
+  }
+}

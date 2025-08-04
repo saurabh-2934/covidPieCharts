@@ -1,0 +1,65 @@
+/* Write your CSS here */
+.cowinDashboard-container {
+  background-color: #161625;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.nav-container {
+  width: 80%;
+}
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+.web-logo {
+  width: 5%;
+  margin-right: 8px;
+}
+.logo-heading {
+  font-family: 'Roboto';
+  color: #2cc6c6;
+  font-size: 13px;
+}
+.loader {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.component-container {
+  width: 80%;
+}
+.cowin-heading {
+  font-family: 'Roboto';
+  color: #cbd5e1;
+  font-size: 13px;
+}
+.failure-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.failure {
+  width: 100%;
+}
+.failure-heading {
+  font-family: 'Courier New', Courier, monospace;
+  color: #ffffff;
+}
+@media screen and (min-width: 576px) {
+  .web-logo {
+    width: 3%;
+  }
+  .logo-heading {
+    font-size: 20px;
+  }
+  .cowin-heading {
+    font-size: 23px;
+  }
+}
